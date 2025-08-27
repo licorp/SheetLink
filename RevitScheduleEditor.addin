@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddin>
+  <Text>Revit Schedule Editor</Text>
+  <Description>Edit schedule data directly in WPF window</Description>
+  <Assembly>RevitScheduleEditor.dll</Assembly>
+  <FullClassName>RevitScheduleEditor.App</FullClassName>
+  <VendorId>RevitScheduleEditor</VendorId>
+  <VendorDescription>Your Company</VendorDescription>
+</RevitAddin>

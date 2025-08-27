@@ -1,0 +1,32 @@
+<Window x:Class="RevitScheduleEditor.ScheduleEditorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Schedule Editor" Height="600" Width="800"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Hàng 1: Lựa chọn Schedule và Nút Preview -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+            <Label Content="Select Schedule:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <ComboBox x:Name="ScheduleComboBox" Width="300" 
+                      DisplayMemberPath="Name"
+                      VerticalContentAlignment="Center"/>
+            <!-- NÚT MỚI ĐƯỢC THÊM VÀO -->
+            <Button x:Name="PreviewButton" Content="Preview/Edit" Width="100" Margin="10,0,0,0" 
+                    Click="PreviewButton_Click"/>
+        </StackPanel>
+
+        <!-- Hàng 2: Bảng dữ liệu -->
+        <DataGrid Grid.Row="1" x:Name="ScheduleDataGrid" AutoGenerateColumns="True" CanUserAddRows="False"/>
+
+        <!-- Hàng 3: Nút hành động -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Update Model" Width="120" Height="30" Click="UpdateModel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
